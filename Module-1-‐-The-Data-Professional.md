@@ -1,2 +1,12 @@
-<a href = "https://www.my-course.co.uk/mod/assign/view.php?id=853605"> <h4>Assignment 1: Collaborative Discussion 1</h4> </a>                  <a href = "https://www.my-course.co.uk/mod/assign/view.php?id=853606"> <h4>Assignment 2: Collaborative Discussion 2</h4> </a>                  <a href = "https://www.my-course.co.uk/mod/assign/view.php?id=853580"> <h4>Assignment 3: Data Analytics Report</h4> </a>                  
-<a href = "https://www.my-course.co.uk/mod/assign/view.php?id=853600"> <h4>Assignment 4: Data Analytics Implementation</h4> </a>
+
+***
+[Assignment # 1](https://www.my-course.co.uk/mod/assign/view.php?id=853605)
+
+***
+[Assignment # 2](https://www.my-course.co.uk/mod/assign/view.php?id=853606)
+
+***
+[Assignment # 3](https://www.my-course.co.uk/mod/assign/view.php?id=853580)       
+
+***
+[Assignment # 4](https://www.my-course.co.uk/mod/assign/view.php?id=853600)
